@@ -12,9 +12,10 @@
 ![Data](https://img.shields.io/badge/data-WVS_·_Asian_Barometer_·_OpenDOSM-555?style=flat-square)
 
 Undergraduate dissertation (POLS0102), BSc PPE with Social Data Science, UCL. Supervisor: Prof. Roland Kappe.
-📄 [Read the dissertation (PDF)](paper/dissertation.pdf) <!-- TODO: add the PDF or remove this link -->
+📄 [Read the dissertation (PDF)](https://github.com/user-attachments/files/35843063/TKQW2.POLS0102.4.docx) 
 
 ---
+
 
 ## Summary
 
@@ -74,4 +75,4 @@ malaysia-economic-voting/
 To reproduce: get the survey files (see `data/README.md`), run `renv::restore()`, then run the scripts in `R/` in order.
 
 ---
-<sub>Part of [Shon's portfolio](https://github.com/YOUR-HANDLE) · conflict data, political economy, defence policy</sub>
+<sub>Part of [Loon Wei's portfolio](https://github.com/LoonWeiFoo) · conflict data, political economy, defence policy</sub>
