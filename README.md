@@ -3,7 +3,7 @@
   Do not commit raw WVS or Asian Barometer microdata. Both have their own access terms. Ship scripts and download instructions instead.
 -->
 
-# Retrospective Economic Voting in Malaysia
+# Divided Retrospection: Testing the Ethnic Modetation of Asymmetric Economic Voting in Malaysia
 
 **Do Malaysian voters punish incumbents for bad economic times? Do losses weigh more than gains? Does ethnicity change the answer?**
 
@@ -12,7 +12,7 @@
 ![Data](https://img.shields.io/badge/data-WVS_·_Asian_Barometer_·_OpenDOSM-555?style=flat-square)
 
 Undergraduate dissertation (POLS0102), BSc PPE with Social Data Science, UCL. Supervisor: Prof. Roland Kappe.
-📄 [Read the dissertation (PDF)](https://github.com/user-attachments/files/35843063/TKQW2.POLS0102.4.docx) 
+📄 [Read the dissertation (PDF)](https://github.com/user-attachments/files/35847473/MSIA_ECONOMIC_VOTING_PUBLIC.POLS0102.pdf)
 
 ---
 
